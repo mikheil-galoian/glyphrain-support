@@ -1,4 +1,4 @@
-# GlyphRain
+# Glypha Rain
 
 [Настройка и помощь](https://mikheil-galoian.github.io/glyphrain-support/) · [Конфиденциальность](https://mikheil-galoian.github.io/glyphrain-support/privacy.html) · [Задать вопрос](https://github.com/mikheil-galoian/glyphrain-support/issues/new)
 
